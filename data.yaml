@@ -1,0 +1,10 @@
+path: D:/master_dataset
+train: images
+val: images
+
+nc: 4
+names:
+  0: motorcycle
+  1: person
+  2: helmet
+  3: no_helmet
